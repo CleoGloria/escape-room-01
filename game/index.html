@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Locks at Tea Time — an escape room game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0f2330; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(100vw, 177.78vh); height: auto; display: block;
+    box-shadow: 0 12px 48px rgba(0,0,0,.55); background: #fdf3d8;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script src="src/logic.js"></script>
+<script src="src/art.js"></script>
+<script src="src/panels.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
